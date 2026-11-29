@@ -1,13 +1,13 @@
 @extends('layouts.app')
 
-@section('title', 'Asbestos Lab Blog')
-@section('meta_description', 'Practical notes on asbestos surveys, air clearance, and PLM/TEM analysis from Slatepeak Asbestos Lab in Denver.')
+@section('title', 'LumaFlow Journal')
+@section('meta_description', 'Practical notes on complete decongestive therapy, compression fitting, manual lymphatic drainage, and swelling self-management from LumaFlow Lymphedema Therapy in Charlotte.')
 
 @section('content')
 <section class="section">
     <div class="wrap">
-        <h2>From the lab bench</h2>
-        <p class="lede">Practical notes on surveys, clearance monitoring, lab methods, and Front Range project tips.</p>
+        <h2>From the care team</h2>
+        <p class="lede">Practical notes on complete decongestive therapy, compression fitting, manual lymphatic drainage, and swelling self-management, scheduling, and patient support from LumaFlow.</p>
         <div class="grid-3">
             @forelse($posts as $post)
                 <a class="panel" href="{{ route('blog.show', $post->slug) }}">

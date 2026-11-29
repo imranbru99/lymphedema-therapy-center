@@ -27,8 +27,8 @@ class BusinessOpsSeeder extends Seeder
     public function run(): void
     {
         $admin = User::query()->where('email', 'admin@example.com')->first();
-        $manager = User::query()->where('email', 'manager@slatepeakasbestos.com')->first();
-        $field = User::query()->where('email', 'field@slatepeakasbestos.com')->first();
+        $manager = User::query()->where('email', 'manager@lumaflow.example')->first();
+        $field = User::query()->where('email', 'ops@lumaflow.example')->first();
         $customers = Customer::query()->orderBy('id')->get();
         $projects = Project::query()->orderBy('id')->get();
         $products = Product::query()->orderBy('id')->get();
@@ -83,10 +83,10 @@ class BusinessOpsSeeder extends Seeder
         ));
 
         $employees = collect([
-            ['name' => 'Elena Vasquez', 'email' => 'manager@slatepeakasbestos.com', 'phone' => '(303) 555-0101', 'role_title' => 'Operations Manager', 'department' => 'Ops', 'hourly_rate' => 48, 'user_id' => $manager?->id],
-            ['name' => 'Jonah Pierce', 'email' => 'field@slatepeakasbestos.com', 'phone' => '(303) 555-0102', 'role_title' => 'Field Technician', 'department' => 'Field', 'hourly_rate' => 32, 'user_id' => $field?->id],
-            ['name' => 'Priya Desai', 'email' => 'priya.desai@slatepeakasbestos.com', 'phone' => '(303) 555-0103', 'role_title' => 'Lab Analyst', 'department' => 'Lab', 'hourly_rate' => 38, 'user_id' => null],
-            ['name' => 'Marcus Webb', 'email' => 'marcus.webb@slatepeakasbestos.com', 'phone' => '(303) 555-0104', 'role_title' => 'Air Monitoring Tech', 'department' => 'Field', 'hourly_rate' => 30, 'user_id' => null],
+            ['name' => 'Elena Vasquez', 'email' => 'manager@lumaflow.example', 'phone' => '(303) 555-0101', 'role_title' => 'Operations Manager', 'department' => 'Ops', 'hourly_rate' => 48, 'user_id' => $manager?->id],
+            ['name' => 'Jonah Pierce', 'email' => 'ops@lumaflow.example', 'phone' => '(303) 555-0102', 'role_title' => 'Field Technician', 'department' => 'Field', 'hourly_rate' => 32, 'user_id' => $field?->id],
+            ['name' => 'Priya Desai', 'email' => 'care.lymphedematherapycenter@example.com', 'phone' => '(303) 555-0103', 'role_title' => 'Lab Analyst', 'department' => 'Lab', 'hourly_rate' => 38, 'user_id' => null],
+            ['name' => 'Marcus Webb', 'email' => 'support.lymphedematherapycenter@example.com', 'phone' => '(303) 555-0104', 'role_title' => 'Air Monitoring Tech', 'department' => 'Field', 'hourly_rate' => 30, 'user_id' => null],
             ['name' => 'Admin User', 'email' => 'admin@example.com', 'phone' => '(303) 555-0100', 'role_title' => 'Owner', 'department' => 'Admin', 'hourly_rate' => 0, 'user_id' => $admin?->id],
         ])->map(fn ($row, $i) => Employee::query()->updateOrCreate(
             ['email' => $row['email']],

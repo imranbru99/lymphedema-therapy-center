@@ -81,10 +81,10 @@ class AiService
     public function generate(string $type, string $prompt): string
     {
         $message = match ($type) {
-            'blog' => "Write a concise SEO blog post outline and intro for an asbestos testing laboratory about: {$prompt}",
-            'description' => "Write a compelling service description for asbestos testing / lab analysis: {$prompt}",
-            'automation' => "Suggest 5 practical AI automations for an asbestos testing SME ERP related to: {$prompt}",
-            'troubleshoot' => "Troubleshoot this asbestos testing / lab operations issue with clear steps: {$prompt}",
+            'blog' => "Write a concise blog post outline and intro for a lymphedema therapy center about: {$prompt}",
+            'description' => "Write a compelling service description for a lymphedema therapy center: {$prompt}",
+            'automation' => "Suggest 5 practical AI automations for a lymphedema therapy center ERP related to: {$prompt}",
+            'troubleshoot' => "Troubleshoot this lymphedema therapy center operations issue with clear steps: {$prompt}",
             default => $prompt,
         };
 

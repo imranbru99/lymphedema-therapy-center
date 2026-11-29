@@ -32,7 +32,7 @@ class AiStudio extends Page implements HasForms
     {
         $this->form->fill([
             'type' => 'blog',
-            'prompt' => 'When a Denver remodel needs an asbestos survey before demo day',
+            'prompt' => 'How should LumaFlow explain complete decongestive therapy, compression fitting, manual lymphatic drainage, and swelling self-management for a first-time patient?',
         ]);
     }
 
